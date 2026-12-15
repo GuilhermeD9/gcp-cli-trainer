@@ -1,0 +1,5 @@
+# Compiled binaries
+/gcp-cli-trainer
+*.exe
+*.test
+*.out
